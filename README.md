@@ -66,3 +66,7 @@ movie_recommendation_system/
 - Scikit-Learn Documentation
 
 - Tutorials on Collaborative Filtering
+
+## Team Members
+  - Gouri Phadnis - https://github.com/gouriphadnis0301
+  - Shubham Raghuwanshi - https://github.com/ShubhamRaghu03
